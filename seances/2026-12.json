@@ -1,5 +1,65 @@
 [
   {
+    "who": "Mélodie",
+    "date": "2026-12-04",
+    "jour": "vendredi 4 décembre (midi)",
+    "at": "5 min",
+    "kind": "Hebdomadaire",
+    "titre": "« Je me réveille à 4h du matin avec l'angoisse de faire des projets »",
+    "body": "Elle se réveille à 4h du matin, le cerveau en boucle. Depuis son divorce, elle s'était interdit tout projet : de toute façon ça finit par se péter la gueule. Laure lui donne un exercice qui va à l'envers de son instinct.",
+    "win": "",
+    "tags": [
+      "Stress & anxiété",
+      "Sommeil & hygiène de vie",
+      "Confiance en soi"
+    ]
+  },
+  {
+    "who": "Nelly",
+    "date": "2026-12-04",
+    "jour": "vendredi 4 décembre (midi)",
+    "at": "20 min",
+    "kind": "Hebdomadaire",
+    "titre": "« Tu veux aller au juge pour 26 € ? » — la dernière demande amiable",
+    "body": "Son ex refuse d'augmenter la pension, refuse de prendre les enfants plus souvent et ne veut pas communiquer ses revenus. Laure lui donne la marche à suivre, point par point, avant de saisir le juge.",
+    "win": "Les messages de son ex ne la mettent plus en colère — elle en rit",
+    "tags": [
+      "Argent avec l'ex",
+      "Communication avec l'ex",
+      "Procédure & audience"
+    ]
+  },
+  {
+    "who": "Elodie",
+    "date": "2026-12-04",
+    "jour": "vendredi 4 décembre (midi)",
+    "at": "30 min",
+    "kind": "Hebdomadaire",
+    "titre": "« Faut-il être guérie pour retomber amoureuse ? »",
+    "body": "Séparée depuis deux ans, les semaines sans les enfants sont très dures et elle a envie d'aimer à nouveau. Alors : on attend d'aller bien, ou on y va ? Laure déplace complètement la question.",
+    "win": "",
+    "tags": [
+      "Refaire ma vie amoureuse",
+      "Dépendance affective",
+      "Solitude & vide"
+    ]
+  },
+  {
+    "who": "Céline V",
+    "date": "2026-12-04",
+    "jour": "vendredi 4 décembre (midi)",
+    "at": "1 h 10",
+    "kind": "Hebdomadaire",
+    "titre": "Le premier Noël sans ma maman — et la culpabilité d'aller bien",
+    "body": "Sa maman est morte en mars. La semaine prochaine c'est son anniversaire, puis les fêtes. Elle a peur du contrecoup, et une culpabilité qu'elle n'attendait pas : celle d'aller plutôt bien.",
+    "win": "Elle a parlé de sa maman à son père — et depuis, sa fille en parle beaucoup plus",
+    "tags": [
+      "Tristesse & deuil",
+      "Culpabilité",
+      "Ma famille & mes proches"
+    ]
+  },
+  {
     "who": "Sabine F",
     "date": "2026-12-01",
     "jour": "mardi 1er décembre (midi)",
